@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cue</title>
+  <meta name="description" content="Cue helps you pick a few things a day that fit your free time.">
+  <style>
+    :root { color-scheme: light dark; --bg: #F7F6F2; --surface: #FFFFFF; --ink: #1C1C1A; --muted: #6B6962; --border: #E6E4DD; --accent: #3B5BDB; --on: #FFFFFF; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #141412; --surface: #1E1E1B; --ink: #F2F1EC; --muted: #A3A199; --border: #33322E; --accent: #7C93F0; --on: #0E1330; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, system-ui, "Segoe UI", sans-serif; }
+    main { max-width: 640px; margin: 0 auto; padding: 48px 20px 64px; }
+    .mark { display: inline-flex; width: 44px; height: 44px; border-radius: 12px; align-items: center; justify-content: center; background: var(--accent); color: var(--on); font-weight: 700; font-size: 20px; }
+    h1 { font-size: 32px; line-height: 1.2; margin: 20px 0 8px; }
+    h2 { font-size: 19px; margin: 32px 0 8px; }
+    p, ul { margin: 0 0 12px; } ul { padding-left: 20px; } li { margin-bottom: 6px; }
+    .muted { color: var(--muted); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-top: 24px; } .card h2 { margin-top: 0; } .card p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="mark" aria-hidden="true">C</span>
+    <h1>Cue</h1>
+    <p class="muted">A few things a day, sized to your free time.</p>
+    <p>Cue is a personal planning app for iPhone and the web. You type what you need to do, and Cue suggests 3 to 5 things for today that fit around your calendar.</p>
+
+    <div class="card">
+      <h2>How Cue uses Google</h2>
+      <ul>
+        <li><strong>Sign-in:</strong> your Google account signs you in to Cue.</li>
+        <li><strong>Google Calendar:</strong> if you choose to link it, Cue reads your events to show what's next and find your free time. It can only read. It can't add, change or delete events.</li>
+      </ul>
+      <p>You can unlink your calendar any time in Cue's Settings.</p>
+    </div>
+
+    <p style="margin-top: 24px">Cue is a small private project and isn't open for sign-ups yet.</p>
+    <p><a href="privacy.html">Privacy policy</a></p>
+  </main>
+</body>
+</html>
