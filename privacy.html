@@ -30,12 +30,14 @@
     <h2>What Cue keeps</h2>
     <ul>
       <li><strong>Your account:</strong> the name, email address and profile picture link that Google shares when you sign in.</li>
-      <li><strong>What you add:</strong> your tasks, areas and settings.</li>
-      <li><strong>Your calendar link, if you make one:</strong> the email address of the linked Google account, and an encrypted key that lets Cue read that calendar.</li>
+      <li><strong>What you add:</strong> your tasks, areas and settings. Cue also keeps a copy on your device so it opens quickly, and removes it when you sign out.</li>
+      <li><strong>Your calendar link, if you make one:</strong> the email address of the linked Google account, and an encrypted key that lets Cue use that calendar the way you allowed.</li>
+      <li><strong>What Cue adds to your calendar, if you allow it:</strong> which task it was for and its time, so Cue can move it or take it off when you ask.</li>
     </ul>
 
     <h2>Google Calendar</h2>
-    <p>Linking a calendar is optional. Cue asks for permission to read only, and can't add, change or delete events.</p>
+    <p>Linking a calendar is optional. Linking lets Cue read your events, and nothing more.</p>
+    <p>If you allow it, Cue adds the tasks you choose to its own Cue calendar. Google asks you for this separately. Each task is added, moved or taken off only when you tap to do it. Cue can't change your other events, and you can turn this off in Settings.</p>
     <p>Your events are read from Google when you open Cue, to show what's next and work out your free time. They pass through Cue's server to your device and aren't saved in Cue's database.</p>
     <p>Cue's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. Calendar information isn't used for ads, isn't used to train AI models, and isn't read by people, unless you ask for help with a problem or the law requires it.</p>
 
@@ -43,6 +45,7 @@
     <p>These companies process information for Cue, only to keep it running:</p>
     <ul>
       <li><strong>Supabase:</strong> stores your account, tasks and calendar link, in the United States.</li>
+      <li><strong>Expo:</strong> runs the web version of Cue.</li>
       <li><strong>GitHub:</strong> stores encrypted nightly backups for 30 days.</li>
       <li><strong>Sentry:</strong> receives crash reports. Cue removes account details, email addresses and page addresses before sending them.</li>
       <li><strong>Google:</strong> provides sign-in and Google Calendar.</li>
@@ -51,7 +54,7 @@
     <h2>How long it's kept, and deleting it</h2>
     <ul>
       <li><strong>Tasks you delete</strong> are cleared for good after 30 days.</li>
-      <li><strong>Unlinking your calendar</strong> in Settings deletes Cue's key right away and asks Google to cancel it. You can also remove Cue in your <a href="https://myaccount.google.com/connections">Google Account</a>.</li>
+      <li><strong>Unlinking your calendar</strong> in Settings deletes Cue's key right away and asks Google to cancel it. Tasks already on your Cue calendar stay in Google until you delete them there. You can also remove Cue in your <a href="https://myaccount.google.com/connections">Google Account</a>.</li>
       <li><strong>To delete your account and everything in it,</strong> write to the address below. It's removed from Cue within 7 days, and from backups within 30 days after that.</li>
     </ul>
 
